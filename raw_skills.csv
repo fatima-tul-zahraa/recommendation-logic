@@ -1,0 +1,16 @@
+job_role,required_skills
+Data Scientist,Python SQL Machine Learning Statistics Data Analysis Pandas NumPy Visualization
+DevOps Engineer,AWS Docker Kubernetes CI/CD Automation Linux Git Cloud Computing
+Backend Developer,Java Python SQL APIs REST Databases Git Microservices
+Frontend Developer,JavaScript React HTML CSS TypeScript UI Design Web Design
+Full Stack Developer,JavaScript Python React Node.js SQL APIs Git Web Design
+Cloud Architect,AWS Azure Cloud Computing Automation Kubernetes Networking Security
+Machine Learning Engineer,Python Machine Learning TensorFlow PyTorch Data Structures Algorithms Statistics
+Mobile App Developer,Flutter Dart Java Kotlin Firebase REST APIs Mobile UI
+Data Analyst,SQL Excel Python Data Analysis Visualization Statistics Pandas
+Cybersecurity Analyst,Security Networking Linux Python Cryptography Risk Assessment
+Database Administrator,SQL Databases Backup Recovery Performance Tuning Security Linux
+QA / Test Engineer,Testing Automation Python Selenium CI/CD Bug Tracking
+UI/UX Designer,Figma Design Wireframing User Research Prototyping Web Design
+Systems Administrator,Linux Networking Automation Scripting Security Cloud Computing
+Site Reliability Engineer,Kubernetes Docker Automation Monitoring Linux CI/CD Cloud Computing
